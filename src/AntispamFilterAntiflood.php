@@ -274,7 +274,7 @@ class AntispamFilterAntiflood extends SpamFilter
         }
 
         return
-        (new Form('antiflood-form'))
+        (new Form('gui_filter_antiflood-form'))
         ->action($url)
         ->method('post')
         ->fields([
