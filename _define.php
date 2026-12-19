@@ -18,9 +18,9 @@ if (isset($this) && is_object($this) && method_exists($this, 'registerModule') &
         'Anti flood',
         'Anti flood spam filter',
         'dcTeam',
-        '8.0',
+        '8.1',
         [
-            'date'        => '2026-11-08T10:09:02+0100',
+            'date'        => '2026-12-19T10:42:43+0100',
             'requires'    => [['core', '2.40']],
             'permissions' => 'My',
             'priority'    => 200,
